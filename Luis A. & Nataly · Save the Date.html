@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis A. &amp; Nataly · Save the Date</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+/* VOICE: romántico, ceremonial, íntimo.
+   IDEA: un sobre de terciopelo vino con sello de cera que se abre, y dentro un corazón de pétalos de rosa.
+   PICTURE: primero el sobre a pantalla completa; luego el corazón de pétalos que se aparta con el dedo.
+   COLOUR and TYPE: vino #5b0f1d, rosa pálido #f7eeee, rojo pétalo, filo dorado; Pinyon Script + Cormorant Garamond.
+   LAYOUT: una sola pantalla centrada en cada etapa: sobre → tarjeta con nombres, corazón, fecha, botón. */
+:root{color-scheme:light;--wine:#5b0f1d;--wine2:#7a1a2b;--blush:#f7eeee;--ink:#4a2a30;--gold:#d9b878;--seal:#f3e6dc}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--wine);color:var(--ink);font:17px/1.5 "Cormorant Garamond",Georgia,serif;overflow:hidden;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.env{position:fixed;inset:0;z-index:3;overflow:hidden;perspective:1400px;background:radial-gradient(90% 70% at 50% 45%,#6e1626,#4a0b17 70%,#360610);transition:opacity 1s ease}
+.env .tex{position:absolute;inset:0;width:100%;height:100%}
+.sheen{position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 48%,rgba(255,200,150,0),rgba(255,200,150,0));transition:background 1.2s}
+.env.glow .sheen{background:radial-gradient(60% 40% at 50% 48%,rgba(255,200,140,.28),rgba(255,200,150,0))}
+.lines{position:absolute;inset:0;width:100%;height:100%}
+.lines line{stroke:#caa06a;stroke-width:.25;opacity:.55;transition:opacity .8s,stroke .8s;vector-effect:non-scaling-stroke}
+.env.glow .lines line{stroke:#ffe2a6;opacity:1;filter:drop-shadow(0 0 3px #ffcf7a)}
+.flap{position:absolute;left:0;top:0;width:100%;height:48%;transform-origin:50% 0;transition:transform 1.1s cubic-bezier(.6,.05,.3,1);z-index:2;transform-style:preserve-3d}
+.flap .f{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(180deg,#6f1828 0%,#83223a 60%,#6a1424 100%);box-shadow:inset 0 -30px 60px rgba(0,0,0,.2)}
+.flap svg{position:absolute;inset:0;width:100%;height:100%}
+.flap line{stroke:#d8b07a;stroke-width:1.4;vector-effect:non-scaling-stroke;transition:stroke .8s,filter .8s}
+.env.glow .flap line{stroke:#ffe6b0;filter:drop-shadow(0 0 4px #ffcf7a)}
+.env.open .flap{transform:rotateX(178deg)}
+.env.open .flap .f{background:linear-gradient(0deg,#b86d74,#9b3f4c)}
+.light{position:absolute;left:50%;top:46%;width:20px;height:20px;margin:-10px;border-radius:50%;background:radial-gradient(circle,#fff8e6 0%,#ffd98f 35%,rgba(255,190,110,0) 70%);transform:scale(0);opacity:0;transition:transform 1.6s ease-in,opacity .6s;z-index:1}
+.env.open .light{transform:scale(90);opacity:1}
+.seal{position:absolute;left:50%;top:48%;width:clamp(150px,42vw,196px);aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;background:none;cursor:pointer;z-index:4;transition:transform 1.1s cubic-bezier(.6,.05,.3,1),opacity .8s,filter .6s;animation:pulse 2.4s ease-in-out infinite}
+.seal svg{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+.seal:focus-visible{outline:2px solid var(--gold);outline-offset:6px;border-radius:50%}
+.env.glow .seal{animation:none;filter:drop-shadow(0 0 22px #ffd48a) drop-shadow(0 0 50px rgba(255,200,120,.7))}
+.env.open .seal{transform:translate(-50%,-48vh) scale(.8);opacity:0}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.04)}}
+.tap{position:absolute;left:0;right:0;bottom:max(9vh,calc(env(safe-area-inset-bottom) + 40px));text-align:center;color:#f1d9c2;font:italic 400 19px "Cormorant Garamond",serif;letter-spacing:.04em;opacity:.85;z-index:4;transition:opacity .5s;animation:breathe 2.4s ease-in-out infinite}
+.env.glow .tap{opacity:0}
+@keyframes breathe{50%{opacity:.45}}
+.env.gone{opacity:0;pointer-events:none}
+</style>
+<section class="env" id="env" aria-label="Sobre de la invitación">
+  <svg class="tex" aria-hidden="true">
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0"/></filter>
+    <rect width="100%" height="100%" filter="url(#grain)"/>
+  </svg>
+  <div class="sheen"></div>
+  <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <line x1="50" y1="48" x2="0" y2="100"/><line x1="50" y1="48" x2="100" y2="100"/>
+  </svg>
+  <div class="light"></div>
+  <div class="flap"><div class="f"></div>
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="0" x2="50" y2="100"/><line x1="100" y1="0" x2="50" y2="100"/></svg>
+  </div>
+  <button class="seal" id="seal" type="button" aria-label="Abrir la invitación">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <defs>
+        <radialGradient id="wx" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fffaf3"/><stop offset=".6" stop-color="#f1e2d6"/><stop offset="1" stop-color="#d9c2b2"/></radialGradient>
+        <radialGradient id="wx2" cx="55%" cy="60%" r="60%"><stop offset="0" stop-color="#eadbcf"/><stop offset="1" stop-color="#f8efe7"/></radialGradient>
+      </defs>
+      <path d="M116.0 60.0 L117.3 62.0 L118.2 64.1 L118.5 66.1 L118.0 68.2 L116.9 70.0 L115.4 71.8 L113.6 73.4 L111.9 74.9 L110.6 76.4 L109.7 78.1 L109.3 79.9 L109.3 82.0 L109.5 84.1 L109.5 86.3 L109.1 88.4 L108.2 90.1 L106.8 91.6 L104.9 92.6 L102.8 93.4 L100.6 94.0 L98.5 94.7 L96.9 95.6 L95.7 96.9 L94.8 98.6 L94.2 100.7 L93.6 103.0 L92.8 105.2 L91.8 107.2 L90.4 108.6 L88.6 109.5 L86.5 109.9 L84.3 109.9 L82.2 109.8 L80.1 109.8 L78.2 110.1 L76.5 110.9 L75.0 112.2 L73.4 113.8 L71.8 115.5 L70.0 117.0 L68.1 118.0 L66.1 118.3 L64.1 118.0 L62.0 117.0 L60.0 115.6 L58.1 114.2 L56.3 113.0 L54.5 112.2 L52.7 111.9 L50.8 112.2 L48.8 112.7 L46.7 113.4 L44.6 113.8 L42.6 113.7 L40.7 113.0 L39.1 111.8 L37.7 110.1 L36.5 108.2 L35.4 106.3 L34.2 104.8 L32.7 103.6 L31.0 103.0 L29.0 102.7 L26.6 102.7 L24.2 102.6 L21.9 102.3 L19.9 101.5 L18.4 100.2 L17.3 98.5 L16.6 96.4 L16.2 94.2 L15.9 92.0 L15.4 90.1 L14.6 88.4 L13.3 87.0 L11.6 85.7 L9.7 84.5 L7.8 83.2 L6.2 81.7 L5.1 80.0 L4.7 78.0 L4.9 75.8 L5.7 73.5 L6.7 71.3 L7.6 69.2 L8.3 67.3 L8.4 65.4 L8.0 63.6 L7.1 61.8 L6.0 60.0 L4.9 58.1 L4.2 56.1 L3.9 54.1 L4.3 52.2 L5.3 50.4 L6.7 48.7 L8.3 47.1 L9.6 45.6 L10.7 44.0 L11.2 42.2 L11.1 40.3 L10.8 38.1 L10.3 35.7 L9.9 33.4 L9.9 31.1 L10.5 29.1 L11.7 27.4 L13.5 26.2 L15.5 25.2 L17.7 24.5 L19.7 23.7 L21.4 22.7 L22.8 21.4 L23.8 19.8 L24.6 17.8 L25.4 15.7 L26.4 13.7 L27.7 12.1 L29.3 10.9 L31.3 10.4 L33.6 10.4 L36.0 10.7 L38.3 11.2 L40.4 11.6 L42.4 11.6 L44.1 11.0 L45.6 9.9 L47.2 8.5 L48.7 6.8 L50.4 5.4 L52.2 4.3 L54.1 3.8 L56.1 3.9 L58.1 4.6 L60.0 5.6 L61.9 6.7 L63.7 7.5 L65.5 7.9 L67.3 7.8 L69.3 7.1 L71.4 6.2 L73.7 5.2 L75.9 4.5 L78.1 4.4 L80.1 4.9 L81.8 6.0 L83.3 7.7 L84.6 9.7 L85.7 11.6 L86.9 13.4 L88.3 14.8 L89.9 15.7 L91.8 16.2 L93.9 16.6 L96.1 17.0 L98.1 17.6 L99.9 18.7 L101.1 20.3 L101.9 22.3 L102.3 24.5 L102.4 26.9 L102.4 29.2 L102.7 31.2 L103.4 32.9 L104.6 34.2 L106.3 35.4 L108.2 36.5 L110.2 37.6 L112.0 39.0 L113.3 40.6 L114.0 42.4 L114.2 44.5 L113.8 46.6 L113.2 48.7 L112.7 50.7 L112.4 52.6 L112.7 54.5 L113.4 56.3 L114.6 58.1Z" fill="url(#wx)"/>
+      <circle cx="60" cy="60" r="38" fill="url(#wx2)" stroke="#d3bba9" stroke-width="1.5"/>
+      <circle cx="60" cy="60" r="34" fill="none" stroke="#e2cfc0" stroke-width=".8"/>
+      <text x="60" y="61" text-anchor="middle" dominant-baseline="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="30" fill="#8a6650" stroke="#fffaf4" stroke-width="1" paint-order="stroke" style="filter:drop-shadow(0 .6px .4px rgba(90,55,35,.35))">L<tspan dx="3" font-size="21" font-weight="500" font-style="normal" fill="#a3826b">&amp;</tspan><tspan dx="3">N</tspan></text>
+    </svg>
+  </button>
+  <div class="tap">Toca el sello para abrir</div>
+</section>
+
+<style>
+.card{position:fixed;inset:0;background:radial-gradient(110% 80% at 50% 35%,#fdf8f7,var(--blush) 60%,#efdfdf);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.6vh,14px);padding:max(env(safe-area-inset-top),20px) 18px max(env(safe-area-inset-bottom),20px);text-align:center;overflow:hidden}
+.eyebrow{margin:0;font:500 13px "Cormorant Garamond",serif;letter-spacing:.32em;text-transform:uppercase;color:#a0757b}
+.names{margin:0;font:italic 500 clamp(32px,9.5vw,46px)/1.05 "Cormorant Garamond",serif;color:var(--ink)}
+.names i{font-family:"Pinyon Script",cursive;font-style:normal;color:#9a3242;padding:0 .1em}
+.hz{position:relative;width:min(86vw,370px,52svh*1.11);aspect-ratio:1/.9;touch-action:none}
+.hz>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.inside{position:absolute;inset:19% 13% 24%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.inside .k{font:500 12px "Cormorant Garamond",serif;letter-spacing:.16em;text-transform:uppercase;color:#a0757b}
+.inside .t{margin:0;font:italic 400 clamp(15px,4.3vw,18px)/1.3 "Cormorant Garamond",serif;color:#5b3a40;text-wrap:balance}
+.inside .d{margin-top:6px;font:600 clamp(18px,5.2vw,24px)/1.1 "Cormorant Garamond",serif;color:#3b1f25;white-space:nowrap}
+#pc{position:absolute;left:-20%;top:-20%;width:140%;height:140%;pointer-events:none}
+#hit{position:absolute;inset:0;cursor:grab}
+.inside .pl{font:italic 500 clamp(15px,4.4vw,18px)/1.2 "Cormorant Garamond",serif;color:#7a4b52;letter-spacing:.04em}
+.hint{font:italic 16px "Cormorant Garamond",serif;color:#8a6a6f;min-height:24px;transition:opacity .6s}
+.after{display:flex;flex-direction:column;align-items:center;gap:6px;opacity:0;transform:translateY(8px);transition:opacity 1s,transform 1s;pointer-events:none}
+.card.done .after{opacity:1;transform:none;pointer-events:auto}
+.card.done .hint{opacity:0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font:600 16px "Cormorant Garamond",serif;letter-spacing:.08em;color:#fff6ef;text-decoration:none;background:linear-gradient(180deg,#86203a,#5b0f1d);box-shadow:0 8px 20px -8px rgba(91,15,29,.6),inset 0 1px 0 rgba(255,255,255,.2)}
+.again{background:none;border:0;min-height:44px;color:#8a6a6f;font:italic 15px "Cormorant Garamond",serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.btn:focus-visible,.again:focus-visible,.mus:focus-visible{outline:2px solid #9a3242;outline-offset:3px}
+.mus{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));width:46px;height:46px;border-radius:50%;border:0;background:var(--wine);color:#fff;display:grid;place-items:center;cursor:pointer;z-index:6;box-shadow:0 6px 16px -6px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .8s}
+.mus.on{opacity:1;pointer-events:auto}
+#rain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+</style>
+<main class="card" id="card" aria-live="polite">
+  <p class="eyebrow">Save the date</p>
+  <h1 class="names">Luis A. <i>&amp;</i> Nataly</h1>
+  <div class="hz" id="hz">
+    <svg viewBox="0 0 100 90" aria-hidden="true">
+      <defs><filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#b78a8f" flood-opacity=".35"/></filter></defs>
+      <path d="M50 86C22 67 3 50 6 28 8 12 25 3 39 9c6 3 9 8 11 12 2-4 5-9 11-12 14-6 31 3 33 19 3 22-16 39-44 58Z" fill="#fffbfa" filter="url(#sh)"/>
+    </svg>
+    <div class="inside">
+      <div class="k">Acompáñanos a celebrar</div>
+      <p class="t">Con mucha alegría te invitamos a ser testigo del comienzo de nuestro para siempre</p>
+      <div class="d">11 de diciembre de 2027</div>
+      <div class="pl">Caracas</div>
+    </div>
+    <canvas id="pc"></canvas>
+    <div id="hit"></div>
+  </div>
+  <div class="hint" id="hint">Desliza tu dedo sobre los pétalos</div>
+  <div class="after">
+    <a class="btn" id="cal" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      Agregar al calendario
+    </a>
+    <button class="again" id="again" type="button">Abrir de nuevo</button>
+  </div>
+</main>
+<canvas id="rain"></canvas>
+<button class="mus" id="mus" type="button" aria-label="Pausar música">
+  <svg id="mi" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+</button>
+
+<script>
+{
+const NAMES = "Luis A. & Nataly", Y = 2027, M = 12, D = 11;
+const pad = n => String(n).padStart(2,"0");
+document.getElementById("cal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+  + "&text=" + encodeURIComponent("Boda de " + NAMES)
+  + "&dates=" + `${Y}${pad(M)}${pad(D)}/${Y}${pad(M)}${pad(D+1)}`
+  + "&details=" + encodeURIComponent("¡Reserva la fecha! La invitación formal llegará pronto.")
+  + "&location=" + encodeURIComponent("Caracas");
+
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const env = document.getElementById("env"), card = document.getElementById("card");
+const HP = "M50 86C22 67 3 50 6 28 8 12 25 3 39 9c6 3 9 8 11 12 2-4 5-9 11-12 14-6 31 3 33 19 3 22-16 39-44 58Z";
+
+/* ---------- petal sprites ---------- */
+const COLS = [["#6e0a17","#a3162a"],["#7d0d1c","#b81f33"],["#8f1022","#c9283a"],["#5e0812","#931426"],["#a01a2c","#d23b4b"]];
+const SPR = COLS.map(([a,b]) => {
+  const c = document.createElement("canvas"), s = 48; c.width = c.height = s;
+  const x = c.getContext("2d"); x.translate(s/2,s/2);
+  const g = x.createRadialGradient(-4,-8,2,0,0,22); g.addColorStop(0,b); g.addColorStop(1,a);
+  x.fillStyle = g; x.beginPath(); x.moveTo(0,-20);
+  x.bezierCurveTo(19,-19,17,12,0,20); x.bezierCurveTo(-17,12,-19,-19,0,-20); x.fill();
+  x.strokeStyle = "rgba(40,0,6,.35)"; x.lineWidth = 1; x.stroke();
+  x.strokeStyle = "rgba(255,190,190,.22)"; x.lineWidth = 1.2; x.beginPath(); x.moveTo(-6,-12); x.quadraticCurveTo(-9,0,-4,12); x.stroke();
+  return c;
+});
+function drawP(cx,p){ cx.save(); cx.globalAlpha = p.a; cx.translate(p.x,p.y); cx.rotate(p.r); cx.scale(p.s/20, p.s/20*p.f); cx.drawImage(SPR[p.k],-24,-24); cx.restore(); }
+
+/* ---------- music box (Web Audio) ---------- */
+let ac = null, mg = null, playing = false, timer = null, step = 0;
+const MEL = [76,79,84,83,79,81,79,76,74,77,81,79,77,76,74,72, 76,79,84,86,84,83,81,79,77,81,79,76,74,76,72,-1];
+const BASS = [48,45,41,43];
+function note(m,t,v,dur){ const o = ac.createOscillator(), g = ac.createGain(); o.type = "sine"; o.frequency.value = 440*2**((m-69)/12);
+  const o2 = ac.createOscillator(); o2.type="sine"; o2.frequency.value = o.frequency.value*3; const g2 = ac.createGain(); g2.gain.value=.12;
+  o2.connect(g2).connect(g); o.connect(g).connect(mg);
+  g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(v,t+.01); g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+  o.start(t); o2.start(t); o.stop(t+dur+.05); o2.stop(t+dur+.05); }
+function tick(){ const t = ac.currentTime + .05, b = .36;
+  for (let i=0;i<4;i++){ const n = MEL[(step+i)%MEL.length]; if (n>0) note(n, t+i*b, .22, 2.2); }
+  note(BASS[Math.floor(step/8)%4], t, .14, 3); step += 4; }
+function startMusic(){ try{ ac = ac || new (window.AudioContext||window.webkitAudioContext)(); mg = mg || ac.createGain(); mg.gain.value = .35; mg.connect(ac.destination);
+  ac.resume(); playing = true; tick(); timer = setInterval(tick, 1440); document.getElementById("mus").classList.add("on"); }catch(e){} }
+const musB = document.getElementById("mus"), mi = document.getElementById("mi");
+musB.addEventListener("click", () => {
+  if (!ac) return;
+  if (playing){ clearInterval(timer); ac.suspend(); playing = false; musB.setAttribute("aria-label","Reproducir música"); mi.innerHTML = '<path d="M8 5l11 7-11 7z"/>'; }
+  else { ac.resume(); tick(); timer = setInterval(tick,1440); playing = true; musB.setAttribute("aria-label","Pausar música"); mi.innerHTML = '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>'; }
+});
+
+/* ---------- envelope ---------- */
+let opened = false;
+document.getElementById("seal").addEventListener("click", () => {
+  if (opened) return; opened = true; startMusic();
+  const T = RM ? [0,0,0,200] : [0,1300,2700,3300];
+  env.classList.add("glow");
+  setTimeout(()=>{ env.classList.add("open"); }, T[1]);
+  setTimeout(()=>{ env.classList.add("gone"); buildHeart(); }, T[2]);
+  setTimeout(()=>{ env.style.display = "none"; }, T[3]+800);
+});
+
+/* ---------- petal heart ---------- */
+const hz = document.getElementById("hz"), pc = document.getElementById("pc"), px = pc.getContext("2d"), hit = document.getElementById("hit");
+let P = [], W = 0, H = 0, OX = 0, OY = 0, inner0 = 0, revealed = false, running = false, last = null;
+function buildHeart(){
+  const dpr = Math.min(devicePixelRatio||1,2);
+  W = hz.clientWidth; H = hz.clientHeight; OX = W*.2; OY = H*.2;
+  pc.width = W*1.4*dpr; pc.height = H*1.4*dpr; px.setTransform(dpr,0,0,dpr,0,0);
+  const sx = W/100, sy = H/90, hp = new Path2D(HP);
+  const test = document.createElement("canvas").getContext("2d");
+  const inside = (x,y) => test.isPointInPath(hp, x/sx, y/sy);
+  const innerTest = (x,y) => test.isPointInPath(hp, 50+((x/sx)-50)/.74, 47+((y/sy)-47)/.74);
+  P = []; const n = Math.round(W*H/95);
+  let tries = 0;
+  while (P.length < n && tries++ < n*8){
+    const x = Math.random()*W, y = Math.random()*H;
+    if (!inside(x,y)) continue;
+    const s = W*(.03+Math.random()*.018);
+    P.push({x:x+OX,y:y+OY,r:Math.random()*6.28,s,f:.8+Math.random()*.3,k:(Math.random()*SPR.length)|0,a:1,
+      inner:innerTest(x,y),free:false,vx:0,vy:0,vr:0,life:0});
+  }
+  P.sort((a,b)=>a.inner-b.inner);
+  inner0 = P.filter(p=>p.inner).length;
+  revealed = false; card.classList.remove("done");
+  document.getElementById("hint").style.opacity = "";
+  if (RM){ P.forEach(p=>{ if(p.inner) p.a = 0; }); }
+  loop();
+}
+function loop(){ if (running) return; running = true; requestAnimationFrame(frame); }
+function frame(){
+  px.clearRect(0,0,W*1.4,H*1.4);
+  let moving = false, left = 0;
+  for (const p of P){
+    if (p.free){ p.vy += .18; p.vx *= .985; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life++; if (p.life>25) p.a -= .025; moving = true; }
+    if (p.inner && !p.free && p.a>0) left++;
+    if (p.a > 0) drawP(px,p);
+  }
+  P = P.filter(p => p.a > 0);
+  if (!revealed && inner0 && left/inner0 < .18) reveal();
+  if (moving || last) requestAnimationFrame(frame); else running = false;
+}
+function pt(e){ const r = hz.getBoundingClientRect(); return {x:e.clientX-r.left+OX, y:e.clientY-r.top+OY}; }
+function push(a,b){
+  const R = Math.max(30, W*.11), dx = b.x-a.x, dy = b.y-a.y;
+  for (const p of P){
+    if (p.free || (!p.inner && !revealed)) continue;
+    const ex = p.x-b.x, ey = p.y-b.y, d = Math.hypot(ex,ey);
+    if (d < R){ p.free = true; const k = (R-d)/R*4+1.5;
+      p.vx = ex/(d||1)*k + dx*.25; p.vy = ey/(d||1)*k + dy*.25 - 2.5; p.vr = (Math.random()-.5)*.3; }
+  }
+  loop();
+}
+hit.addEventListener("pointerdown", e => { hit.setPointerCapture(e.pointerId); last = pt(e); push(last,last); });
+hit.addEventListener("pointermove", e => { if (!last) return; const p = pt(e); push(last,p); last = p; });
+const up = () => { last = null; };
+hit.addEventListener("pointerup", up); hit.addEventListener("pointercancel", up);
+
+function reveal(){
+  revealed = true;
+  for (const p of P) if (p.inner && !p.free){ p.free = true; p.vx = (Math.random()-.5)*2; p.vy = -Math.random()*2; p.vr = (Math.random()-.5)*.2; }
+  loop();
+  setTimeout(()=>{ card.classList.add("done"); rain(); }, 900);
+  setTimeout(()=>{ for (const p of P){ p.free = true; p.vx = (Math.random()-.5)*1.4; p.vy = -Math.random()*1.5; p.vr = (Math.random()-.5)*.15; p.life = -Math.random()*60; } loop(); }, RM ? 0 : 3200);
+}
+
+/* ---------- petal rain ---------- */
+const rc = document.getElementById("rain"), rx = rc.getContext("2d");
+function rain(){
+  if (RM) return;
+  const r = Math.min(devicePixelRatio||1,2), w = innerWidth, h = innerHeight;
+  rc.width = w*r; rc.height = h*r; rx.setTransform(r,0,0,r,0,0);
+  const R = Array.from({length:70}, () => ({x:Math.random()*w, y:-30-Math.random()*h*1.2, s:9+Math.random()*9, f:.7+Math.random()*.3,
+    r:Math.random()*6.28, vr:(Math.random()-.5)*.04, vy:.9+Math.random()*1.3, sw:Math.random()*6.28, k:(Math.random()*SPR.length)|0, a:.55+Math.random()*.35}));
+  const t0 = performance.now();
+  (function f(t){
+    rx.clearRect(0,0,w,h); const age = t-t0, fade = age>9000 ? Math.max(0,1-(age-9000)/2000) : 1;
+    for (const p of R){ p.y += p.vy; p.sw += .02; p.x += Math.sin(p.sw)*.6; p.r += p.vr;
+      const a = p.a; p.a = a*fade; drawP(rx,p); p.a = a; }
+    if (age < 11000) requestAnimationFrame(f); else rx.clearRect(0,0,w,h);
+  })(t0);
+}
+
+document.getElementById("again").addEventListener("click", () => {
+  env.style.display = ""; void env.offsetWidth;
+  env.className = "env"; opened = false; card.classList.remove("done");
+  if (ac && playing){ clearInterval(timer); ac.suspend(); playing = false; }
+  musB.classList.remove("on"); P = []; px.clearRect(0,0,pc.width,pc.height);
+});
+}
+</script>
+</body>
+</html>
